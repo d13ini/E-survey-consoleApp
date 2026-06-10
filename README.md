@@ -13,12 +13,12 @@ A lightweight, terminal-based survey management system designed to create, distr
 
 ## 🛠️ Built With
 
-- **Language:** C# / Java / Python
+- **Language:** Java
 - **Environment:** Console Terminal
 
 ## 📋 Prerequisites
 
-Before running this project, ensure you have your programming language's runtime or SDK installed (such as the .NET SDK, JDK, or Python 3).
+Before running this project, ensure you have your programming language's runtime or SDK installed.
 
 ## ⚙️ Getting Started & Installation
 
